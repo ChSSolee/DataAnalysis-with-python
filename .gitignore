@@ -1,0 +1,7 @@
+*.pdf
+*.py
+.ipynb_checkpoints/
+Pandas, Numpy, Matplotlib, Seaborn/
+__pycache__/
+datasets/
+examples/
